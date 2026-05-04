@@ -1,0 +1,19 @@
+form-title: "§6SheepKits"
+form-content: "§fChoisis ton kit :"
+
+kits:
+  starter:
+    permission: ""
+    cooldown: 300
+    items:
+      - "stone_sword:1"
+      - "bread:16"
+      - "oak_planks:32"
+
+  vip:
+    permission: ""
+    cooldown: -1
+    items:
+      - "iron_sword:1"
+      - "golden_apple:2"
+      - "cooked_beef:32"

@@ -1,0 +1,16 @@
+name: SheepKits
+main: SheepKits\Main
+version: 1.0.0
+api: 5.0.0
+author: MatthieuPN
+
+commands:
+  kits:
+    description: Ouvre le menu des kits
+    usage: "/kits"
+    aliases: ["kit"]
+    permission: sheepkits.command.kits
+
+permissions:
+  sheepkits.command.kits:
+    default: true
